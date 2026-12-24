@@ -27,12 +27,6 @@
 
 ---
 
-## 🚀 Featured Projects
-- **Civic-Issue-System** — Smart civic issue reporting platform  
-- **Gram-Shayak-Portal** — Digital village assistance portal  
-
----
-
 ## 📫 Connect With Me
 <p align="center">
   <a href="https://www.linkedin.com/in/arsh-tiwari-5b9a24372">
